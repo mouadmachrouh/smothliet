@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SMOTHLIET</title>
 
 <style>
@@ -396,6 +397,162 @@ body{
  opacity:1;
  transform:scale(1.1);
 }
+
+/* ===== RESPONSIVE MOBILE STYLES ===== */
+@media (max-width: 768px) {
+ .top-nav{
+  padding:15px 20px;
+  font-size:14px;
+ }
+ 
+ .hero{
+  padding:50px 15px;
+ }
+ 
+ .hero h1{
+  font-size:32px;
+ }
+ 
+ .hero p{
+  font-size:14px;
+ }
+ 
+ .search-container{
+  padding:0 15px;
+ }
+ 
+ .search-bar{
+  font-size:14px;
+  padding:14px 45px 14px 16px;
+ }
+ 
+ .rappers-grid{
+  grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+  gap:15px;
+  padding:20px 15px;
+ }
+ 
+ .rapper-poster{
+  height:250px;
+ }
+ 
+ .rapper-name{
+  font-size:18px;
+  bottom:10px;
+  left:10px;
+ }
+ 
+ .profile-hero{
+  height:50vh;
+ }
+ 
+ .profile-overlay{
+  bottom:20px;
+  left:20px;
+  right:20px;
+ }
+ 
+ .profile-overlay h1{
+  font-size:36px;
+ }
+ 
+ .profile-overlay p{
+  font-size:14px;
+ }
+ 
+ .profile-content{
+  padding:20px 15px;
+ }
+ 
+ .section-title{
+  font-size:20px;
+  margin-top:30px;
+ }
+ 
+ .albums-grid{
+  grid-template-columns:repeat(auto-fill,minmax(120px,1fr));
+  gap:15px;
+ }
+ 
+ .album-title{
+  font-size:12px;
+ }
+ 
+ .album-year{
+  font-size:11px;
+ }
+ 
+ .track-cover-small{
+  width:40px;
+  height:40px;
+ }
+ 
+ .track-title{
+  font-size:14px;
+ }
+ 
+ .track-meta{
+  font-size:11px;
+ }
+ 
+ .feature-title{
+  font-size:14px;
+ }
+ 
+ .feature-artist{
+  font-size:12px;
+ }
+ 
+ .close-btn{
+  top:15px;
+  right:15px;
+  font-size:28px;
+ }
+ 
+ .back-btn{
+  top:15px;
+  left:15px;
+  width:40px;
+  height:40px;
+ }
+ 
+ .socials{
+  gap:10px;
+ }
+ 
+ .social-btn{
+  width:36px;
+  height:36px;
+ }
+}
+
+@media (max-width: 480px) {
+ .hero h1{
+  font-size:28px;
+ }
+ 
+ .rappers-grid{
+  grid-template-columns:repeat(2, 1fr);
+  gap:10px;
+  padding:15px 10px;
+ }
+ 
+ .rapper-poster{
+  height:200px;
+ }
+ 
+ .rapper-name{
+  font-size:16px;
+ }
+ 
+ .profile-overlay h1{
+  font-size:28px;
+ }
+ 
+ .albums-grid{
+  grid-template-columns:repeat(2, 1fr);
+ }
+}
 </style>
 </head>
 <body>
@@ -592,7 +749,7 @@ const rappers=[
  },
  //morpho
  {
-  name:"L’Morphine",
+  name:"L'Morphine",
   city:"Midelt",
   bio:".",
   
